@@ -1,11 +1,11 @@
-# Horikita-9-Suzune-Max-Ultrafast
+# PrairieSparks
 
 专注 **AI Agent 工具链**、**MCP Apps** 与**零依赖原生桌面/终端工具**的独立开发者。  
 Independent builder crafting zero-dependency developer tools, MCP apps, and local-first utilities for AI coding workflows.
 
 ## Featured Project
 
-### [Antigravity Hub](https://github.com/Horikita-9-Suzune-Max-Ultrafast/antigravity-hub)
+### [Antigravity Hub](https://github.com/PrairieSparks/antigravity-hub)
 
 专为 **Google Antigravity** 打造的模块化零依赖原生控制中心（MCP App），全部基于原生 Node.js 24 构建（无 `node_modules`），全明文源码可审计：
 
@@ -28,5 +28,5 @@ Independent builder crafting zero-dependency developer tools, MCP apps, and loca
 
 ## Contact
 
-欢迎交流合作与项目反馈，可通过仓库 [Issues](https://github.com/Horikita-9-Suzune-Max-Ultrafast/antigravity-hub/issues) 或个人主页显示的邮箱联系。  
-Feel free to reach out via [GitHub Issues](https://github.com/Horikita-9-Suzune-Max-Ultrafast/antigravity-hub/issues) or the email listed on my GitHub profile.
+欢迎交流合作与项目反馈，可通过仓库 [Issues](https://github.com/PrairieSparks/antigravity-hub/issues) 或个人主页显示的邮箱联系。  
+Feel free to reach out via [GitHub Issues](https://github.com/PrairieSparks/antigravity-hub/issues) or the email listed on my GitHub profile.
