@@ -50,17 +50,18 @@
 | [**PrairieSparks.github.io**](https://github.com/PrairieSparks/PrairieSparks.github.io) | [🌐 访问官网与在线简历 ↗](https://prairiesparks.github.io/) | 个人技术作品集总站 + 硬核架构复盘专栏 + `@media print` 一键导出纯净白底黑字 A4 PDF 双语简历。 |
 | [**cs-visual-lab**](https://github.com/PrairieSparks/cs-visual-lab) | [🎮 在线运行实验站 ↗](https://prairiesparks.github.io/cs-visual-lab/) | 零后端 CS 408 交互式原理仿真：TCP Reno/Tahoe 拥塞控制、B+Tree 分裂、OS 页面置换与 Belady 异常、5 节点 Raft 分区容错。 |
 | [**codecity-3d**](https://github.com/PrairieSparks/codecity-3d) | [🌆 在线生成 3D 代码城 ↗](https://prairiesparks.github.io/codecity-3d/) | Three.js + Squarified Treemap 3D 霓虹代码城市生成器，支持浏览器直扫 GitHub 仓库与本地零依赖 Node 24 CLI 提取 Git 热点。 |
-| [**classics-from-scratch**](https://github.com/PrairieSparks/classics-from-scratch) | `Pure Rust` + `Pure Python` | 6 大经典 CS/AI 算法 147–367 行零依赖复现（一致性哈希环、质数双哈希布隆、零 `unsafe` 跳表、Bitcask KV、字节级 BPE、RoPE Mini-Transformer + KV-Cache）。 |
+| [**classics-from-scratch**](https://github.com/PrairieSparks/classics-from-scratch) | `Pure Rust` + `Pure Python` | 10 大经典 CS/AI 算法零依赖单文件复现（一致性哈希、质数布隆、无 `unsafe` 跳表、Bitcask KV、128B 无锁 SPSC `281.9M msgs/s`、Raft Figure 2 `907k/s`、字节级 BPE、RoPE KV-Cache、Autograd+AdamW、FlashAttention+LoRA `64×`）。 |
 
 ---
 
-## 极客零依赖 CLI 工具矩阵（Zero-Dep CLI Trio）
+## 极客零依赖 CLI 工具矩阵（Zero-Dep CLI Suite）
 
 | 工具 | 核心栈 | 实测能力与定位 |
 | :--- | :--- | :--- |
 | [**logpulse**](https://github.com/PrairieSparks/logpulse) | `Rust 2024` · `0 Crates` | 单遍流式 Drain3 日志模板聚类、Z-score 错误突刺检测与 P50/P95/P99 延迟剖析（实测 **392,959 lines/s** / **43.4 MB/s**，Linux+Windows CI ✓）。 |
 | [**mcp-proxy**](https://github.com/PrairieSparks/mcp-proxy) | `Node.js 24` · `0 npm` | MCP JSON-RPC 2.0 stdio 透明抓包、循环安全密钥脱敏、回归重放与防 DNS 重绑定 127.0.0.1 实时 Trace UI（实测 **143,222 frames/s**，Linux+Windows CI ✓）。 |
 | [**sh-explain**](https://github.com/PrairieSparks/sh-explain) | `Rust 2024` · `0 Crates` | 跨平台 Shell / PowerShell 防手滑静态安全审计与中英双语命令解释器：25 类规则（含多跳管道、`-EncodedCommand` 静态解码与截断告警），实测 **247,720 cmds/s**。 |
+| [**git-archaeology**](https://github.com/PrairieSparks/git-archaeology) | `Rust 2024` · `0 Crates` | 零壳流式 Git 仓库法医剖析器：Bus Factor 巴士因子、知识孤岛、跨目录隐式共变耦合矩阵、重命名历史贯通与严格 CSP 静态 HTML 报告（实测 **673,725 commits/s**，Linux+Windows CI ✓）。 |
 
 ---
 

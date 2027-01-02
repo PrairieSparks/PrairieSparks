@@ -50,7 +50,7 @@ CS & systems developer crafting **zero-dependency storage engines**, **AI routin
 | [**PrairieSparks.github.io**](https://github.com/PrairieSparks/PrairieSparks.github.io) | [🌐 Open Portfolio & Resume ↗](https://prairiesparks.github.io/) | Engineering portfolio hub, architecture field notes, and `@media print` A4 print-to-PDF bilingual resume. |
 | [**cs-visual-lab**](https://github.com/PrairieSparks/cs-visual-lab) | [🎮 Launch Interactive Lab ↗](https://prairiesparks.github.io/cs-visual-lab/) | Zero-backend CS 408 simulators: TCP Reno/Tahoe congestion control, B+Tree splits, OS paging/Belady's anomaly & 5-node Raft fault injection. |
 | [**codecity-3d**](https://github.com/PrairieSparks/codecity-3d) | [🌆 Launch CodeCity 3D ↗](https://prairiesparks.github.io/codecity-3d/) | Three.js + Squarified Treemap 3D neon codebase skyline with live GitHub Trees API scanning and zero-dep Node 24 Git hotspot CLI. |
-| [**classics-from-scratch**](https://github.com/PrairieSparks/classics-from-scratch) | `Pure Rust` + `Pure Python` | 6 classic CS & AI algorithms in 147–367 LOC each: Consistent Hashing, Prime Bloom/Counting Filters, zero-`unsafe` SkipList, Bitcask KV, Byte-Level BPE & RoPE Mini-Transformer. |
+| [**classics-from-scratch**](https://github.com/PrairieSparks/classics-from-scratch) | `Pure Rust` + `Pure Python` | 10 foundational CS & AI algorithms from scratch: Consistent Hashing, Prime Bloom Filter, Arena SkipList, Bitcask KV, 128B Lock-Free SPSC (`281.9M/s`), Raft Figure 2 (`907k/s`), BPE, RoPE KV-Cache, Autograd+AdamW & FlashAttention+LoRA (`64×`). |
 
 ---
 
@@ -61,6 +61,7 @@ CS & systems developer crafting **zero-dependency storage engines**, **AI routin
 | [**logpulse**](https://github.com/PrairieSparks/logpulse) | `Rust 2024` · `0 Crates` | Single-pass Drain3 streaming log template miner, Z-score error spike detector & P50/P95/P99 latency profiler (**392,959 lines/s** / **43.4 MB/s**, Dual-OS CI ✓). |
 | [**mcp-proxy**](https://github.com/PrairieSparks/mcp-proxy) | `Node.js 24` · `0 npm` | MCP JSON-RPC 2.0 stdio inspector, cycle-safe secret redactor, regression replayer & DNS-rebinding-hardened 127.0.0.1 Trace UI (**143,222 frames/s**, Dual-OS CI ✓). |
 | [**sh-explain**](https://github.com/PrairieSparks/sh-explain) | `Rust 2024` · `0 Crates` | Cross-platform Shell & PowerShell static safety auditor & bilingual explainer with 25 rules, multi-hop pipeline analysis & `-EncodedCommand` UTF-16LE decoding (**247,720 cmds/s**). |
+| [**git-archaeology**](https://github.com/PrairieSparks/git-archaeology) | `Rust 2024` · `0 Crates` | Zero-shell Git forensics CLI: repo/directory Bus Factor, Knowledge Silos, cross-dir co-change coupling, unified rename history & strict-CSP HTML reports (**673,725 commits/s**, Dual-OS CI ✓). |
 
 ---
 
