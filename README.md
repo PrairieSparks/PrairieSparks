@@ -54,6 +54,16 @@
 
 ---
 
+## 极客零依赖 CLI 工具矩阵（Zero-Dep CLI Trio）
+
+| 工具 | 核心栈 | 实测能力与定位 |
+| :--- | :--- | :--- |
+| [**logpulse**](https://github.com/PrairieSparks/logpulse) | `Rust 2024` · `0 Crates` | 单遍流式 Drain3 日志模板聚类、Z-score 错误突刺检测与 P50/P95/P99 延迟剖析（实测 **392,959 lines/s** / **43.4 MB/s**，Linux+Windows CI ✓）。 |
+| [**mcp-proxy**](https://github.com/PrairieSparks/mcp-proxy) | `Node.js 24` · `0 npm` | MCP JSON-RPC 2.0 stdio 透明抓包、循环安全密钥脱敏、回归重放与防 DNS 重绑定 127.0.0.1 实时 Trace UI（实测 **143,222 frames/s**，Linux+Windows CI ✓）。 |
+| [**sh-explain**](https://github.com/PrairieSparks/sh-explain) | `Rust 2024` · `0 Crates` | 跨平台 Shell / PowerShell 防手滑静态安全审计与中英双语命令解释器：25 类规则（含多跳管道、`-EncodedCommand` 静态解码与截断告警），实测 **247,720 cmds/s**。 |
+
+---
+
 ## 当前深耕方向
 
 - **底层存储与分布式系统** — 从零手写 LSM-Tree、MVCC、WAL 崩溃恢复、Raft 共识与网络拥塞控制等经典 CS 内核与可视化实验室。

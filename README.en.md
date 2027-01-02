@@ -54,6 +54,16 @@ CS & systems developer crafting **zero-dependency storage engines**, **AI routin
 
 ---
 
+## Zero-Dependency CLI Toolkit
+
+| Tool | Stack | Highlights & Measured Throughput |
+| :--- | :--- | :--- |
+| [**logpulse**](https://github.com/PrairieSparks/logpulse) | `Rust 2024` · `0 Crates` | Single-pass Drain3 streaming log template miner, Z-score error spike detector & P50/P95/P99 latency profiler (**392,959 lines/s** / **43.4 MB/s**, Dual-OS CI ✓). |
+| [**mcp-proxy**](https://github.com/PrairieSparks/mcp-proxy) | `Node.js 24` · `0 npm` | MCP JSON-RPC 2.0 stdio inspector, cycle-safe secret redactor, regression replayer & DNS-rebinding-hardened 127.0.0.1 Trace UI (**143,222 frames/s**, Dual-OS CI ✓). |
+| [**sh-explain**](https://github.com/PrairieSparks/sh-explain) | `Rust 2024` · `0 Crates` | Cross-platform Shell & PowerShell static safety auditor & bilingual explainer with 25 rules, multi-hop pipeline analysis & `-EncodedCommand` UTF-16LE decoding (**247,720 cmds/s**). |
+
+---
+
 ## Focus Areas
 
 - **Storage Engines & Systems Core** — From-scratch LSM-Trees, WAL crash recovery, MVCC snapshots, Raft consensus, and interactive CS fundamentals labs.
