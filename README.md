@@ -13,10 +13,11 @@
 </p>
 
 <p>
+  <a href="https://prairiesparks.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-prairiesparks.github.io-38BDF8?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio Site" /></a>
   <a href="https://github.com/PrairieSparks?tab=repositories"><img src="https://img.shields.io/github/stars/PrairieSparks?affiliations=OWNER&style=for-the-badge&logo=github&label=TOTAL%20STARS&color=F59E0B" alt="Total Stars" /></a>
   <a href="https://github.com/PrairieSparks/minilsm/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/PrairieSparks/minilsm/ci.yml?style=for-the-badge&logo=rust&logoColor=white&label=MINILSM%20CI" alt="MiniLSM CI" /></a>
   <a href="https://github.com/PrairieSparks/llm-gateway/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/PrairieSparks/llm-gateway/ci.yml?style=for-the-badge&logo=node.js&logoColor=white&label=GATEWAY%20CI" alt="LLM Gateway CI" /></a>
-  <a href="https://github.com/PrairieSparks/skills/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/PrairieSparks/skills/ci.yml?style=for-the-badge&logo=githubactions&logoColor=white&label=SKILLS%20CI" alt="Skills CI" /></a>
+  <a href="https://github.com/PrairieSparks/classics-from-scratch/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/PrairieSparks/classics-from-scratch/ci.yml?style=for-the-badge&logo=githubactions&logoColor=white&label=CLASSICS%20CI" alt="Classics CI" /></a>
 </p>
 
 </div>
@@ -39,6 +40,17 @@
 | [**flowlens**](https://github.com/PrairieSparks/flowlens) | `Rust` · `Tauri v2` · `React 19` · `ETW` | Windows 本地全链路流量透视与实时审计工作台：零驱动原生 ETW 采集、免 UAC 自动提权、后台常驻内存低至 ~5 MB。 |
 | [**skills**](https://github.com/PrairieSparks/skills) | `Cross-Agent` · `MCP` · `PowerShell/Bash` | 面向 Antigravity / Claude Code / Codex / Cursor / Gemini CLI 的 14 项脱敏跨 Agent 技能与零依赖 MCP 套件：一键软链安装 + Linux/Windows 双端零泄密 CI 门禁。 |
 | [**resetforge**](https://github.com/PrairieSparks/resetforge) | `Python` · `Agent Sandbox` · `DataFlow` | 可重置工作区沙盒与长程 Agent 推理数据合成引擎（ModelScope AI Hackathon Tour 2027 Track 8）。 |
+
+---
+
+## 在线交互实验站与长期连载内功仓
+
+| 项目 | 在线直达 / 定位 | 核心内容 |
+| :--- | :--- | :--- |
+| [**PrairieSparks.github.io**](https://github.com/PrairieSparks/PrairieSparks.github.io) | [🌐 访问官网与在线简历 ↗](https://prairiesparks.github.io/) | 个人技术作品集总站 + 硬核架构复盘专栏 + `@media print` 一键导出纯净白底黑字 A4 PDF 双语简历。 |
+| [**cs-visual-lab**](https://github.com/PrairieSparks/cs-visual-lab) | [🎮 在线运行实验站 ↗](https://prairiesparks.github.io/cs-visual-lab/) | 零后端 CS 408 交互式原理仿真：TCP Reno/Tahoe 拥塞控制、B+Tree 分裂、OS 页面置换与 Belady 异常、5 节点 Raft 分区容错。 |
+| [**codecity-3d**](https://github.com/PrairieSparks/codecity-3d) | [🌆 在线生成 3D 代码城 ↗](https://prairiesparks.github.io/codecity-3d/) | Three.js + Squarified Treemap 3D 霓虹代码城市生成器，支持浏览器直扫 GitHub 仓库与本地零依赖 Node 24 CLI 提取 Git 热点。 |
+| [**classics-from-scratch**](https://github.com/PrairieSparks/classics-from-scratch) | `Pure Rust` + `Pure Python` | 6 大经典 CS/AI 算法 147–367 行零依赖复现（一致性哈希环、质数双哈希布隆、零 `unsafe` 跳表、Bitcask KV、字节级 BPE、RoPE Mini-Transformer + KV-Cache）。 |
 
 ---
 
