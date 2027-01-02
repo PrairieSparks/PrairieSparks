@@ -62,6 +62,7 @@
 | [**mcp-proxy**](https://github.com/PrairieSparks/mcp-proxy) | `Node.js 24` · `0 npm` | MCP JSON-RPC 2.0 stdio 透明抓包、循环安全密钥脱敏、回归重放与防 DNS 重绑定 127.0.0.1 实时 Trace UI（实测 **143,222 frames/s**，Linux+Windows CI ✓）。 |
 | [**sh-explain**](https://github.com/PrairieSparks/sh-explain) | `Rust 2024` · `0 Crates` | 跨平台 Shell / PowerShell 防手滑静态安全审计与中英双语命令解释器：25 类规则（含多跳管道、`-EncodedCommand` 静态解码与截断告警），实测 **247,720 cmds/s**。 |
 | [**git-archaeology**](https://github.com/PrairieSparks/git-archaeology) | `Rust 2024` · `0 Crates` | 零壳流式 Git 仓库法医剖析器：Bus Factor 巴士因子、知识孤岛、跨目录隐式共变耦合矩阵、重命名历史贯通与严格 CSP 静态 HTML 报告（实测 **673,725 commits/s**，Linux+Windows CI ✓）。 |
+| [**prompt-eval-lite**](https://github.com/PrairieSparks/prompt-eval-lite) | `Node.js 24` · `0 npm` · `node:sqlite` | 本地优先 LLM / Prompt 回归评测与 A/B Diff 套件：9 种确定性断言（JSON Schema / Tool-Call / EN+CJK Token-F1 / ReDoS 防护正则 / SLA）、SQLite 历史账本与严格 CSP 静态 HTML 报告（实测 **120,212 cases/s**，Linux+Windows CI ✓）。 |
 
 ---
 

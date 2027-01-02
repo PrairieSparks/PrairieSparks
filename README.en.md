@@ -62,6 +62,7 @@ CS & systems developer crafting **zero-dependency storage engines**, **AI routin
 | [**mcp-proxy**](https://github.com/PrairieSparks/mcp-proxy) | `Node.js 24` · `0 npm` | MCP JSON-RPC 2.0 stdio inspector, cycle-safe secret redactor, regression replayer & DNS-rebinding-hardened 127.0.0.1 Trace UI (**143,222 frames/s**, Dual-OS CI ✓). |
 | [**sh-explain**](https://github.com/PrairieSparks/sh-explain) | `Rust 2024` · `0 Crates` | Cross-platform Shell & PowerShell static safety auditor & bilingual explainer with 25 rules, multi-hop pipeline analysis & `-EncodedCommand` UTF-16LE decoding (**247,720 cmds/s**). |
 | [**git-archaeology**](https://github.com/PrairieSparks/git-archaeology) | `Rust 2024` · `0 Crates` | Zero-shell Git forensics CLI: repo/directory Bus Factor, Knowledge Silos, cross-dir co-change coupling, unified rename history & strict-CSP HTML reports (**673,725 commits/s**, Dual-OS CI ✓). |
+| [**prompt-eval-lite**](https://github.com/PrairieSparks/prompt-eval-lite) | `Node.js 24` · `0 npm` · `node:sqlite` | Local-first LLM & Prompt regression eval harness: 9 deterministic graders (JSON Schema, Tool-Call, EN+CJK Token-F1, ReDoS-guarded Regex, SLAs), native `node:sqlite` A/B diff ledger & strict-CSP HTML reports (**120,212 cases/s**, Dual-OS CI ✓). |
 
 ---
 
