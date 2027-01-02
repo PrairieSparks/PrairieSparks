@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 380" width="1280" height="380" role="img" aria-label="PrairieSparks — AI Agent 工具链、MCP Apps 与本地优先系统构建者">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="PrairieSparks — 零依赖系统引擎、AI 基础设施与本地优先工具构建者">
   <defs>
     <linearGradient id="p-bg-d" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#070B14"/>
@@ -28,70 +28,92 @@
     </filter>
   </defs>
 
-  <rect width="1280" height="380" rx="22" fill="url(#p-bg-d)"/>
-  <rect width="1280" height="380" rx="22" fill="url(#p-dots-d)"/>
-  <rect width="1280" height="380" rx="22" fill="url(#p-amber-d)"/>
-  <rect width="1280" height="380" rx="22" fill="url(#p-cyan-d)"/>
-  <rect x="1" y="1" width="1278" height="378" rx="21" fill="none" stroke="#334155" stroke-opacity="0.7" stroke-width="1.5"/>
+  <rect width="1280" height="400" rx="22" fill="url(#p-bg-d)"/>
+  <rect width="1280" height="400" rx="22" fill="url(#p-dots-d)"/>
+  <rect width="1280" height="400" rx="22" fill="url(#p-amber-d)"/>
+  <rect width="1280" height="400" rx="22" fill="url(#p-cyan-d)"/>
+  <rect x="1" y="1" width="1278" height="398" rx="21" fill="none" stroke="#334155" stroke-opacity="0.7" stroke-width="1.5"/>
   <rect x="52" y="0" width="240" height="3.5" rx="2" fill="url(#p-bar-d)"/>
 
   <!-- LEFT: Identity -->
-  <rect x="56" y="44" width="288" height="30" rx="15" fill="#1E293B" stroke="#475569" stroke-width="1"/>
-  <circle cx="75" cy="59" r="4.5" fill="#F59E0B"/>
-  <text x="89" y="63.5" fill="#E2E8F0" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.5">CS &amp; SYSTEMS BUILDER · OPEN SOURCE</text>
+  <rect x="56" y="48" width="316" height="30" rx="15" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+  <circle cx="75" cy="63" r="4.5" fill="#F59E0B"/>
+  <text x="89" y="67.5" fill="#E2E8F0" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.4">SYSTEMS &amp; AI INFRA BUILDER · OPEN SOURCE</text>
 
-  <text x="56" y="142" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="58" font-weight="800" letter-spacing="-1.2">PrairieSparks</text>
-  <text x="56" y="186" fill="#E2E8F0" font-family="'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="21" font-weight="600">AI Agent 工具链 · MCP Apps · 本地优先原生系统工具</text>
-  <text x="56" y="216" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="15">Crafting zero-dependency developer tools, native desktop utilities &amp; portable AI workflows.</text>
+  <text x="56" y="150" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="58" font-weight="800" letter-spacing="-1.2">PrairieSparks</text>
+  <text x="56" y="194" fill="#E2E8F0" font-family="'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="21" font-weight="600">零依赖系统引擎 · AI 路由网关 · 本地优先原生工具</text>
+  <text x="56" y="224" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="15">Crafting pure-Rust storage kernels, Node 24 AI gateways &amp; portable MCP workflows.</text>
 
   <!-- Tech chips -->
-  <g transform="translate(56, 248)" font-family="ui-monospace, Consolas, monospace" font-size="12.5">
-    <rect x="0" y="0" width="134" height="32" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.55"/>
-    <text x="67" y="20.5" text-anchor="middle" fill="#7DD3FC">Rust / Tauri v2</text>
+  <g transform="translate(56, 260)" font-family="ui-monospace, Consolas, monospace" font-size="12.5">
+    <rect x="0" y="0" width="134" height="32" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-opacity="0.55"/>
+    <text x="67" y="20.5" text-anchor="middle" fill="#FCD34D">Rust / LSM-Tree</text>
 
-    <rect x="146" y="0" width="136" height="32" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-opacity="0.55"/>
-    <text x="214" y="20.5" text-anchor="middle" fill="#FCD34D">Node 24 / MCP</text>
+    <rect x="146" y="0" width="138" height="32" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.55"/>
+    <text x="215" y="20.5" text-anchor="middle" fill="#7DD3FC">Node 24 / MCP</text>
 
-    <rect x="294" y="0" width="132" height="32" rx="8" fill="#0F172A" stroke="#A78BFA" stroke-opacity="0.55"/>
-    <text x="360" y="20.5" text-anchor="middle" fill="#C4B5FD">Python / Eval</text>
+    <rect x="296" y="0" width="132" height="32" rx="8" fill="#0F172A" stroke="#34D399" stroke-opacity="0.55"/>
+    <text x="362" y="20.5" text-anchor="middle" fill="#6EE7B7">Zero-Dep First</text>
 
-    <rect x="438" y="0" width="142" height="32" rx="8" fill="#0F172A" stroke="#34D399" stroke-opacity="0.55"/>
-    <text x="509" y="20.5" text-anchor="middle" fill="#6EE7B7">Zero-Dep First</text>
+    <rect x="440" y="0" width="138" height="32" rx="8" fill="#0F172A" stroke="#A78BFA" stroke-opacity="0.55"/>
+    <text x="509" y="20.5" text-anchor="middle" fill="#C4B5FD">Tauri v2 / ETW</text>
   </g>
 
-  <text x="56" y="334" fill="#64748B" font-family="ui-monospace, Consolas, monospace" font-size="12">Local-First · Transparent &amp; Reversible · Built for Real Engineering Workflows</text>
+  <text x="56" y="346" fill="#64748B" font-family="ui-monospace, Consolas, monospace" font-size="12">6 Flagship Repos · Benchmarked &amp; CI-Verified · Local-First Architecture</text>
 
-  <!-- RIGHT: Featured Projects Stack Card -->
-  <g transform="translate(716, 40)" filter="url(#p-shadow-d)">
-    <rect x="0" y="0" width="508" height="300" rx="18" fill="#0B1120" fill-opacity="0.94" stroke="#334155" stroke-width="1.4"/>
-    <rect x="0" y="0" width="508" height="38" rx="18" fill="#162033"/>
-    <rect x="0" y="22" width="508" height="16" fill="#162033"/>
-    <circle cx="22" cy="19" r="5" fill="#F87171"/>
-    <circle cx="40" cy="19" r="5" fill="#FBBF24"/>
-    <circle cx="58" cy="19" r="5" fill="#34D399"/>
-    <text x="80" y="23.5" fill="#94A3B8" font-family="ui-monospace, Consolas, monospace" font-size="12">featured-repositories · PrairieSparks</text>
+  <!-- RIGHT: 6 Flagship Projects 2x3 Bento Grid -->
+  <g transform="translate(696, 36)" filter="url(#p-shadow-d)">
+    <rect x="0" y="0" width="528" height="328" rx="18" fill="#0B1120" fill-opacity="0.95" stroke="#334155" stroke-width="1.4"/>
+    <rect x="0" y="0" width="528" height="36" rx="18" fill="#162033"/>
+    <rect x="0" y="20" width="528" height="16" fill="#162033"/>
+    <circle cx="20" cy="18" r="4.8" fill="#F87171"/>
+    <circle cx="38" cy="18" r="4.8" fill="#FBBF24"/>
+    <circle cx="56" cy="18" r="4.8" fill="#34D399"/>
+    <text x="76" y="22" fill="#94A3B8" font-family="ui-monospace, Consolas, monospace" font-size="11.5">flagship-portfolio (6 repos) · PrairieSparks</text>
 
-    <!-- 4 Mini Project Rows -->
-    <g transform="translate(18, 54)">
-      <rect x="0" y="0" width="472" height="52" rx="10" fill="#131F35" stroke="#F59E0B" stroke-opacity="0.5"/>
-      <text x="16" y="22" fill="#FCD34D" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="700">antigravity-hub</text>
-      <text x="456" y="22" text-anchor="end" fill="#F59E0B" font-family="ui-monospace, Consolas, monospace" font-size="11.5">Node 24 · MCP App</text>
-      <text x="16" y="41" fill="#CBD5E1" font-family="'Microsoft YaHei', sans-serif" font-size="12">零依赖原生控制中心：上下文监控、跨会话记忆与生态治理</text>
+    <!-- Row 1 -->
+    <g transform="translate(18, 50)">
+      <rect x="0" y="0" width="240" height="78" rx="11" fill="#131F35" stroke="#F59E0B" stroke-opacity="0.55"/>
+      <text x="14" y="24" fill="#FCD34D" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="700">minilsm</text>
+      <text x="226" y="24" text-anchor="end" fill="#F59E0B" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Rust · 0 Crates</text>
+      <text x="14" y="45" fill="#E2E8F0" font-family="'Microsoft YaHei', sans-serif" font-size="11.5">纯 Rust LSM-Tree 存储引擎</text>
+      <text x="14" y="64" fill="#94A3B8" font-family="ui-monospace, Consolas, monospace" font-size="10.5">56.9× Bloom · 13µs · MVCC</text>
 
-      <rect x="0" y="60" width="472" height="52" rx="10" fill="#131F35" stroke="#38BDF8" stroke-opacity="0.5"/>
-      <text x="16" y="82" fill="#7DD3FC" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="700">flowlens</text>
-      <text x="456" y="82" text-anchor="end" fill="#38BDF8" font-family="ui-monospace, Consolas, monospace" font-size="11.5">Rust · Tauri v2 · ETW</text>
-      <text x="16" y="101" fill="#CBD5E1" font-family="'Microsoft YaHei', sans-serif" font-size="12">Windows 零驱动原生 ETW 全链路流量审计台（~5MB 常驻）</text>
+      <rect x="252" y="0" width="240" height="78" rx="11" fill="#131F35" stroke="#38BDF8" stroke-opacity="0.55"/>
+      <text x="266" y="24" fill="#7DD3FC" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="700">llm-gateway</text>
+      <text x="478" y="24" text-anchor="end" fill="#38BDF8" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Node 24 · 0 npm</text>
+      <text x="266" y="45" fill="#E2E8F0" font-family="'Microsoft YaHei', sans-serif" font-size="11.5">多模型 429 热切路由网关</text>
+      <text x="266" y="64" fill="#94A3B8" font-family="ui-monospace, Consolas, monospace" font-size="10.5">SSE · 100% HA · SQLite</text>
+    </g>
 
-      <rect x="0" y="120" width="472" height="52" rx="10" fill="#131F35" stroke="#34D399" stroke-opacity="0.5"/>
-      <text x="16" y="142" fill="#6EE7B7" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="700">skills</text>
-      <text x="456" y="142" text-anchor="end" fill="#34D399" font-family="ui-monospace, Consolas, monospace" font-size="11.5">Cross-Agent · CI ✓</text>
-      <text x="16" y="161" fill="#CBD5E1" font-family="'Microsoft YaHei', sans-serif" font-size="12">14 项脱敏跨 Agent 自定义技能、MCP 套件与一键软链安装器</text>
+    <!-- Row 2 -->
+    <g transform="translate(18, 138)">
+      <rect x="0" y="0" width="240" height="78" rx="11" fill="#131F35" stroke="#34D399" stroke-opacity="0.5"/>
+      <text x="14" y="24" fill="#6EE7B7" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="700">antigravity-hub</text>
+      <text x="226" y="24" text-anchor="end" fill="#34D399" font-family="ui-monospace, Consolas, monospace" font-size="10.5">MCP App</text>
+      <text x="14" y="45" fill="#E2E8F0" font-family="'Microsoft YaHei', sans-serif" font-size="11.5">零依赖原生监控与治理中枢</text>
+      <text x="14" y="64" fill="#94A3B8" font-family="ui-monospace, Consolas, monospace" font-size="10.5">6D Telemetry · FTS5 Memory</text>
 
-      <rect x="0" y="180" width="472" height="52" rx="10" fill="#131F35" stroke="#A78BFA" stroke-opacity="0.5"/>
-      <text x="16" y="202" fill="#C4B5FD" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="700">resetforge</text>
-      <text x="456" y="202" text-anchor="end" fill="#A78BFA" font-family="ui-monospace, Consolas, monospace" font-size="11.5">Python · Sandbox</text>
-      <text x="16" y="221" fill="#CBD5E1" font-family="'Microsoft YaHei', sans-serif" font-size="12">可重置工作区沙盒与长程 Agent 推理数据合成引擎</text>
+      <rect x="252" y="0" width="240" height="78" rx="11" fill="#131F35" stroke="#A78BFA" stroke-opacity="0.5"/>
+      <text x="266" y="24" fill="#C4B5FD" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="700">flowlens</text>
+      <text x="478" y="24" text-anchor="end" fill="#A78BFA" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Tauri v2 · ETW</text>
+      <text x="266" y="45" fill="#E2E8F0" font-family="'Microsoft YaHei', sans-serif" font-size="11.5">Windows 零驱动流量审计台</text>
+      <text x="266" y="64" fill="#94A3B8" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Native ETW · ~5MB RAM</text>
+    </g>
+
+    <!-- Row 3 -->
+    <g transform="translate(18, 226)">
+      <rect x="0" y="0" width="240" height="78" rx="11" fill="#131F35" stroke="#2DD4BF" stroke-opacity="0.45"/>
+      <text x="14" y="24" fill="#5EEAD4" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="700">skills</text>
+      <text x="226" y="24" text-anchor="end" fill="#2DD4BF" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Cross-Agent</text>
+      <text x="14" y="45" fill="#E2E8F0" font-family="'Microsoft YaHei', sans-serif" font-size="11.5">14 项脱敏跨 Agent 技能套件</text>
+      <text x="14" y="64" fill="#94A3B8" font-family="ui-monospace, Consolas, monospace" font-size="10.5">1-Click Install · Dual CI</text>
+
+      <rect x="252" y="0" width="240" height="78" rx="11" fill="#131F35" stroke="#FB7185" stroke-opacity="0.45"/>
+      <text x="266" y="24" fill="#FDA4AF" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="700">resetforge</text>
+      <text x="478" y="24" text-anchor="end" fill="#FB7185" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Python · Eval</text>
+      <text x="266" y="45" fill="#E2E8F0" font-family="'Microsoft YaHei', sans-serif" font-size="11.5">可重置工作区沙盒与推理合成</text>
+      <text x="266" y="64" fill="#94A3B8" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Agent Sandbox · DataFlow</text>
     </g>
   </g>
 </svg>

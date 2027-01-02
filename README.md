@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="PrairieSparks — AI Agent 工具链、MCP Apps 与本地优先系统构建者" src="./assets/banner-light.svg" width="100%" />
+  <img alt="PrairieSparks — 零依赖系统引擎、AI 基础设施与本地优先工具构建者" src="./assets/banner-light.svg" width="100%" />
 </picture>
 
 <br />
@@ -14,8 +14,9 @@
 
 <p>
   <a href="https://github.com/PrairieSparks?tab=repositories"><img src="https://img.shields.io/github/stars/PrairieSparks?affiliations=OWNER&style=for-the-badge&logo=github&label=TOTAL%20STARS&color=F59E0B" alt="Total Stars" /></a>
-  <a href="https://github.com/PrairieSparks?tab=followers"><img src="https://img.shields.io/github/followers/PrairieSparks?style=for-the-badge&logo=github&label=FOLLOWERS&color=0284C7" alt="Followers" /></a>
-  <a href="https://github.com/PrairieSparks/skills"><img src="https://img.shields.io/github/actions/workflow/status/PrairieSparks/skills/ci.yml?style=for-the-badge&logo=githubactions&logoColor=white&label=SKILLS%20CI" alt="Skills CI" /></a>
+  <a href="https://github.com/PrairieSparks/minilsm/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/PrairieSparks/minilsm/ci.yml?style=for-the-badge&logo=rust&logoColor=white&label=MINILSM%20CI" alt="MiniLSM CI" /></a>
+  <a href="https://github.com/PrairieSparks/llm-gateway/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/PrairieSparks/llm-gateway/ci.yml?style=for-the-badge&logo=node.js&logoColor=white&label=GATEWAY%20CI" alt="LLM Gateway CI" /></a>
+  <a href="https://github.com/PrairieSparks/skills/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/PrairieSparks/skills/ci.yml?style=for-the-badge&logo=githubactions&logoColor=white&label=SKILLS%20CI" alt="Skills CI" /></a>
 </p>
 
 </div>
@@ -24,34 +25,36 @@
 
 ## 关于我
 
-专注 **AI Agent 工具链**、**MCP Apps**、**本地优先（Local-First）系统工具**与**模型微调/评测工程**的计算机方向开发者。偏爱用语言与平台原生能力解决真实工作流痛点，拒绝臃肿依赖与黑盒魔法。
+专注 **系统内核与存储引擎**、**AI Agent 基础设施 / MCP Apps** 与 **本地优先（Local-First）系统工具** 的计算机方向开发者。偏爱用语言和操作系统原生能力解决真实工程痛点，坚持可验证基准、零冗余依赖与明文可审计架构。
 
 ---
 
-## 代表作精选
+## 代表作精选（6 大主力开源仓库）
 
-| 项目 | 核心栈 | 工程亮点 |
+| 项目 | 核心栈 | 工程亮点与实测指标 |
 | :--- | :--- | :--- |
+| [**minilsm**](https://github.com/PrairieSparks/minilsm) | `Rust 2024` · `0 Crates` · `LSM-Tree` | 零外部依赖纯 Rust 嵌入式 KV 存储引擎：CRC32 编号 WAL、4KB 分块 SSTable + 共享句柄定位 `pread`（P50 **13 µs**）、双哈希布隆过滤器（缺失键加速 **56.9×**）、K 路归并 Leveled Compaction 与活 MVCC 快照隔离。 |
+| [**llm-gateway**](https://github.com/PrairieSparks/llm-gateway) | `Node.js 24` · `0 npm` · `node:sqlite` | 零依赖 OpenAI 兼容多模型智能路由网关：429/5xx 熔断与同请求无感热切（故障注入 **100% 可用率**）、真正流式 SSE 透传与客户端断开 `499` 中止、LRU 缓存（**2,754 req/s**，P50 **5.4 ms**）、原生 SQLite 预算账本与 XSS 安全实时监控台。 |
 | [**antigravity-hub**](https://github.com/PrairieSparks/antigravity-hub) | `Node.js 24` · `MCP App` · `SQLite FTS5` | 零运行时依赖（无 `node_modules`）模块化控制中心：6 维上下文监控与 TPS/缓存击穿归因、跨会话记忆与交接胶囊、本地代码审查、生态治理与无损界面汉化。 |
 | [**flowlens**](https://github.com/PrairieSparks/flowlens) | `Rust` · `Tauri v2` · `React 19` · `ETW` | Windows 本地全链路流量透视与实时审计工作台：零驱动原生 ETW 采集、免 UAC 自动提权、后台常驻内存低至 ~5 MB。 |
-| [**skills**](https://github.com/PrairieSparks/skills) | `Cross-Agent` · `MCP` · `PowerShell/Bash` | 面向 Antigravity / Claude Code / Codex / Cursor / Gemini CLI 的脱敏自定义技能与 MCP 套件仓：一键软链分发 + 双端零泄密 CI 门禁。 |
+| [**skills**](https://github.com/PrairieSparks/skills) | `Cross-Agent` · `MCP` · `PowerShell/Bash` | 面向 Antigravity / Claude Code / Codex / Cursor / Gemini CLI 的 14 项脱敏跨 Agent 技能与零依赖 MCP 套件：一键软链安装 + Linux/Windows 双端零泄密 CI 门禁。 |
 | [**resetforge**](https://github.com/PrairieSparks/resetforge) | `Python` · `Agent Sandbox` · `DataFlow` | 可重置工作区沙盒与长程 Agent 推理数据合成引擎（ModelScope AI Hackathon Tour 2027 Track 8）。 |
 
 ---
 
 ## 当前深耕方向
 
-- **AI Agent 工具链与 MCP 基础设施** — 沉淀跨 Agent 可移植的技能体系、MCP 控制面、脱敏安全门禁与自动化回归评测框架。
+- **底层存储与分布式系统** — 从零手写 LSM-Tree、MVCC、WAL 崩溃恢复、Raft 共识与网络拥塞控制等经典 CS 内核与可视化实验室。
+- **AI Agent 路由与 MCP 基础设施** — 多模型容灾路由网关、跨 Agent 可移植技能体系、MCP 控制面与脱敏安全门禁。
 - **本地优先系统与原生桌面应用** — 基于 Rust + Tauri v2 + SQLite 打造轻量、低占用、隐私数据不出本机的系统透视与效率工具。
-- **小模型微调与推理评测闭环** — 围绕 1.5B–7B 垂类模型开展 QLoRA / RLVR 训练、端侧量化基准压测（TTFT / tok/s / 精度回归）与开源复现。
 
 ---
 
 ## 工程原则
 
-- **零运行时依赖优先（Zero Runtime Dependencies）**：优先发掘语言和操作系统原生能力（Node.js 24 内置模块、Windows ETW、SQLite FTS5），降低供应链风险。
-- **本地优先与零侵入（Local-First & Non-Intrusive）**：所有缓存与状态保留在独立外部目录，绝不静默污染业务代码仓库。
-- **明文透明与可回滚（Transparent & Reversible）**：配置与规则全明文可审计，关键变更提供 `--dry-run` 演练与一键无损还原。
+- **零运行时依赖优先（Zero Runtime Dependencies）**：优先发掘语言和操作系统原生能力（Rust `std`、Node.js 24 内置 `node:sqlite`、Windows ETW），降低供应链风险。
+- **实测驱动与双审把关（Benchmarked & Audited）**：每个核心项目均附真实复现压测、自动化集成测试与双端 GitHub Actions CI。
+- **本地优先与可回滚（Local-First & Reversible）**：状态持久化清晰边界、不污染业务仓库，关键变更支持安全回退。
 
 ---
 
@@ -59,13 +62,13 @@
 
 | 领域 | 常用技术 |
 | :--- | :--- |
-| **系统与桌面端** | `Rust` · `Tauri v2` · `Windows ETW / Win32` · `SQLite (FTS5)` · `WebView2` |
-| **AI 与 Agent 工程** | `MCP (Model Context Protocol)` · `Python` · `PyTorch` · `Colab GPU / QLoRA` · `Ollama / llama.cpp` |
-| **前端与视觉交互** | `TypeScript` · `React 19` · `Vue 3` · `WebGL2` · `Playwright` |
+| **系统、存储与桌面** | `Rust` · `Tauri v2` · `LSM-Tree / WAL / MVCC` · `Windows ETW / Win32` · `SQLite (FTS5 / WAL)` |
+| **AI 与 Agent 工程** | `MCP (Model Context Protocol)` · `OpenAI Gateway / SSE` · `Python` · `PyTorch` · `Ollama / llama.cpp` |
+| **前端与交互可视化** | `TypeScript` · `React 19` · `Vue 3` · `Canvas / WebGL2` · `Playwright` |
 | **运行时与自动化** | `Node.js 24+` · `PowerShell` · `Bash` · `GitHub Actions` |
 
 ---
 
 <div align="center">
-  欢迎通过任意仓库的 <a href="https://github.com/PrairieSparks/antigravity-hub/issues">Issues</a> 交流技术方案与合作 · <a href="./README.en.md">Switch to English</a>
+  欢迎通过任意仓库的 <a href="https://github.com/PrairieSparks/minilsm/issues">Issues</a> 交流技术方案与合作 · <a href="./README.en.md">Switch to English</a>
 </div>

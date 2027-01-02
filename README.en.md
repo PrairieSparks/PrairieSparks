@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="PrairieSparks — AI Agent Tooling, MCP Apps &amp; Local-First Systems" src="./assets/banner-light.svg" width="100%" />
+  <img alt="PrairieSparks — Zero-Dependency Systems, AI Infrastructure &amp; Local-First Tools" src="./assets/banner-light.svg" width="100%" />
 </picture>
 
 <br />
@@ -14,8 +14,9 @@
 
 <p>
   <a href="https://github.com/PrairieSparks?tab=repositories"><img src="https://img.shields.io/github/stars/PrairieSparks?affiliations=OWNER&style=for-the-badge&logo=github&label=TOTAL%20STARS&color=F59E0B" alt="Total Stars" /></a>
-  <a href="https://github.com/PrairieSparks?tab=followers"><img src="https://img.shields.io/github/followers/PrairieSparks?style=for-the-badge&logo=github&label=FOLLOWERS&color=0284C7" alt="Followers" /></a>
-  <a href="https://github.com/PrairieSparks/skills"><img src="https://img.shields.io/github/actions/workflow/status/PrairieSparks/skills/ci.yml?style=for-the-badge&logo=githubactions&logoColor=white&label=SKILLS%20CI" alt="Skills CI" /></a>
+  <a href="https://github.com/PrairieSparks/minilsm/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/PrairieSparks/minilsm/ci.yml?style=for-the-badge&logo=rust&logoColor=white&label=MINILSM%20CI" alt="MiniLSM CI" /></a>
+  <a href="https://github.com/PrairieSparks/llm-gateway/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/PrairieSparks/llm-gateway/ci.yml?style=for-the-badge&logo=node.js&logoColor=white&label=GATEWAY%20CI" alt="LLM Gateway CI" /></a>
+  <a href="https://github.com/PrairieSparks/skills/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/PrairieSparks/skills/ci.yml?style=for-the-badge&logo=githubactions&logoColor=white&label=SKILLS%20CI" alt="Skills CI" /></a>
 </p>
 
 </div>
@@ -24,34 +25,36 @@
 
 ## About
 
-CS & systems developer crafting **zero-dependency developer tools**, **MCP apps**, **local-first native desktop utilities**, and **portable AI agent workflows**. Focused on leveraging language and OS primitives directly to solve real engineering bottlenecks.
+CS & systems developer crafting **zero-dependency storage engines**, **AI routing & MCP infrastructure**, and **local-first native desktop utilities**. Focused on leveraging language and OS primitives directly with verifiable benchmarks, clean boundaries, and automated CI.
 
 ---
 
-## Featured Open-Source Projects
+## Featured Open-Source Projects (6 Flagship Repositories)
 
-| Project | Stack | Highlights |
+| Project | Stack | Highlights & Measured Results |
 | :--- | :--- | :--- |
+| [**minilsm**](https://github.com/PrairieSparks/minilsm) | `Rust 2024` · `0 Crates` · `LSM-Tree` | Zero-dependency pure Rust embedded KV storage engine: CRC32 rotating WAL, 4KB SSTables with positional `pread` (**13 µs** P50), double-hashing Bloom Filter (**56.9×** negative lookup speedup), K-way Leveled Compaction & live MVCC snapshots. |
+| [**llm-gateway**](https://github.com/PrairieSparks/llm-gateway) | `Node.js 24` · `0 npm` · `node:sqlite` | Zero-dependency OpenAI-compatible multi-provider routing gateway: 429/5xx circuit breaker with hot-failover (**100% availability** under fault injection), line-buffered SSE streaming, LRU cache (**2,754 req/s**, **5.4 ms** P50), native SQLite budget ledger & XSS-safe live dashboard. |
 | [**antigravity-hub**](https://github.com/PrairieSparks/antigravity-hub) | `Node.js 24` · `MCP App` · `SQLite FTS5` | Zero-runtime-dependency (no `node_modules`) modular control center: 6D context telemetry, cache-drop attribution, cross-session memory, local code review, and ecosystem governance. |
 | [**flowlens**](https://github.com/PrairieSparks/flowlens) | `Rust` · `Tauri v2` · `React 19` · `ETW` | Windows local full-path network traffic monitor & real-time audit workbench: zero-driver native ETW capture, zero-UAC elevation, ~5 MB background footprint. |
-| [**skills**](https://github.com/PrairieSparks/skills) | `Cross-Agent` · `MCP` · `PowerShell/Bash` | Portable, sanitized cross-agent Skills & MCP kits for Antigravity, Claude Code, Codex, Cursor, and Gemini CLI with one-command symlink installers and dual-OS zero-leak CI. |
+| [**skills**](https://github.com/PrairieSparks/skills) | `Cross-Agent` · `MCP` · `PowerShell/Bash` | 14 portable, sanitized cross-agent Skills & zero-dep MCP kits for Antigravity, Claude Code, Codex, Cursor, and Gemini CLI with one-command installers and dual-OS zero-leak CI. |
 | [**resetforge**](https://github.com/PrairieSparks/resetforge) | `Python` · `Agent Sandbox` · `DataFlow` | Resettable workspace sandbox & DataFlow-style long-horizon agent reasoning data synthesis engine (ModelScope AI Hackathon Tour 2027 Track 8). |
 
 ---
 
 ## Focus Areas
 
-- **AI Agent Tooling & MCP Infrastructure** — Portable skill libraries, MCP control planes, automated security gates, and evaluation harnesses.
-- **Local-First Systems & Native Desktop** — Lightweight, privacy-preserving system observability and productivity software built with Rust, Tauri v2, and SQLite.
-- **Model Fine-Tuning & Evaluation** — End-to-end QLoRA / RLVR fine-tuning on small models, local quantization benchmarking (TTFT, throughput, accuracy retention), and reproducible eval suites.
+- **Storage Engines & Systems Core** — From-scratch LSM-Trees, WAL crash recovery, MVCC snapshots, Raft consensus, and interactive CS fundamentals labs.
+- **AI Routing & MCP Infrastructure** — Multi-provider failover gateways, portable skill ecosystems, MCP control planes, and security/sanitization gates.
+- **Local-First Systems & Native Desktop** — Lightweight, privacy-preserving system observability and productivity tools built with Rust, Tauri v2, and SQLite.
 
 ---
 
 ## Engineering Principles
 
-- **Zero Runtime Dependencies First** — Prefer native platform & runtime primitives (Node.js 24 built-ins, Windows ETW, SQLite FTS5) to minimize supply-chain risk.
-- **Local-First & Non-Intrusive** — Keep telemetry, caches, and state in external local directories without ever polluting business repositories.
-- **Transparent & Reversible** — Plain-text auditable configs, `--dry-run` previews, and lossless one-command rollback.
+- **Zero Runtime Dependencies First** — Prefer native platform & runtime primitives (Rust `std`, Node.js 24 `node:sqlite`, Windows ETW) to minimize supply-chain risk.
+- **Benchmarked & Audited** — Reproducible benchmarks, edge-case regression suites, and cross-platform GitHub Actions CI on every flagship repository.
+- **Local-First & Reversible** — Clean external state boundaries, transparent plain-text configs, and lossless rollback.
 
 ---
 
@@ -59,13 +62,13 @@ CS & systems developer crafting **zero-dependency developer tools**, **MCP apps*
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Systems & Desktop** | `Rust` · `Tauri v2` · `Windows ETW / Win32` · `SQLite (FTS5)` · `WebView2` |
-| **AI & Agent Infra** | `MCP (Model Context Protocol)` · `Python` · `PyTorch` · `Colab GPU / QLoRA` · `Ollama / llama.cpp` |
-| **Frontend & Visual** | `TypeScript` · `React 19` · `Vue 3` · `WebGL2` · `Playwright` |
+| **Systems, Storage & Desktop** | `Rust` · `Tauri v2` · `LSM-Tree / WAL / MVCC` · `Windows ETW / Win32` · `SQLite (FTS5 / WAL)` |
+| **AI & Agent Infra** | `MCP (Model Context Protocol)` · `OpenAI Gateway / SSE` · `Python` · `PyTorch` · `Ollama / llama.cpp` |
+| **Frontend & Visual** | `TypeScript` · `React 19` · `Vue 3` · `Canvas / WebGL2` · `Playwright` |
 | **Runtime & Automation** | `Node.js 24+` · `PowerShell` · `Bash` · `GitHub Actions` |
 
 ---
 
 <div align="center">
-  Open to engineering collaboration &amp; feedback via <a href="https://github.com/PrairieSparks/antigravity-hub/issues">GitHub Issues</a> · <a href="./README.md">切换至简体中文</a>
+  Open to engineering collaboration &amp; feedback via <a href="https://github.com/PrairieSparks/minilsm/issues">GitHub Issues</a> · <a href="./README.md">切换至简体中文</a>
 </div>
